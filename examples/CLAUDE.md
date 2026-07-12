@@ -15,7 +15,7 @@
 - 项目名：ChatLens
 - 一句话描述：面向香港市场的 B2B AI 对话分析平台，帮助企业从客服/销售对话中提取可执行洞察
 - 技术栈：React 18 + TypeScript + Tailwind CSS（前端）/ Python 3.11 + FastAPI（后端）/ PostgreSQL（数据库）
-- 仓库：github.com/fluten/ChatLens
+- 仓库：github.com/example/ChatLens
 <!-- 🔓 END 生成区：项目信息 -->
 
 <!-- 🔒 START 锁定区：文件体系 -->
@@ -27,10 +27,10 @@
 |------|----------|----------|------|
 | SPEC.md | 开始任何功能开发前 | 需求变更时 | ⚠️ 需用户确认 |
 | TODO.md | 每次 session 开始时 | 新增/完成/调整任务时 | ✅ 自主维护 |
-| ISSUES.md | 修 bug 或遇到问题时 | 发现新问题、状态变更时 | ✅ 自主维护 |
+| ISSUES.md | 文件存在且修 bug 或处理问题时 | 发现新问题、状态变更时 | ✅ 自主维护 |
 | ARCHITECTURE.md | 涉及跨模块改动时 | 新增模块或架构调整时 | ⚠️ 需用户确认 |
-| PROGRESS.md | 每次 session 开始时 | 每完成一个 TODO 项时 | ✅ 自主维护 |
-| DECISIONS.md | 做技术选型或架构决策时 | 新决策产生或状态变更时 | ⚠️ 需用户确认 |
+| PROGRESS.md | 文件存在且 session 需要续接时 | 每完成一个 TODO 项时 | ✅ 自主维护 |
+| DECISIONS.md | 文件存在且需要做技术或架构决策时 | 新决策产生或状态变更时 | ⚠️ 需用户确认 |
 | SCHEMA.md | 涉及数据读写时 | 表结构或数据模型变更时 | ⚠️ 需用户确认 |
 | DESIGN.md | 涉及界面开发时 | 视觉/交互规范变更时 | ⚠️ 需用户确认 |
 | docs/spec/*.md | 对应模块开发时 | 对应模块需求变更时 | ⚠️ 需用户确认 |
@@ -44,11 +44,12 @@
 ## 自动化行为（必须遵守）
 
 ### PROGRESS 更新
-每完成一个 TODO.md 中的任务项：
+`PROGRESS.md` 存在时，每完成一个 TODO.md 中的任务项：
 - 将该项标记为 `[x]`
 - 在 PROGRESS.md「最近完成」区追加：`- [{{日期}}] {{任务描述}} {{关联 issue 编号（如有）}}`
 
 ### ISSUES 联动
+- `ISSUES.md` 不存在且首次发现问题时，先按下方触发规则创建文件
 - 开始修复某 issue → 状态从 🔴待处理 改为 🟡处理中
 - 代码修复完成 → 状态从 🟡处理中 改为 🟢已修复
 - 用户确认验证通过 → 状态改为 ✅已验证
@@ -71,10 +72,35 @@
 当任务涉及多个模块时，必须先读取所有相关 spec 文件再动手写代码。
 
 ### DECISIONS 记录
-做出技术选型或架构决策时，主动在 DECISIONS.md 对应模块下登记。
+`DECISIONS.md` 存在时，做出技术选型或架构决策后主动在对应模块下登记。
+
+### 开发期文件触发创建
+
+以下文件缺失且首次满足触发条件时，按对应 Skill 模板创建：
+
+| 文件 | 首次触发条件 | 模板文件 |
+|------|--------------|----------|
+| ISSUES.md | 发现 bug、技术问题、限制或开放问题 | `ISSUES.md.example` |
+| DECISIONS.md | 需要记录技术或架构决策 | `DECISIONS.md.example` |
+| PROGRESS.md | 新 session 需要回顾进度或交接 | `PROGRESS.md.example` |
+
+模板查找顺序：
+
+1. 项目级 `.claude/skills/project-init/templates/`
+2. 全局 `~/.claude/skills/project-init/templates/`
+3. 当前激活的 `project-init` Skill 资源目录
+
+创建流程：
+
+1. 找到对应模板并复制完整结构
+2. 根据当前项目填充生成区，保留锁定区和重建算法
+3. 写入触发本次创建的首条问题、决策或交接状态
+4. 向用户报告创建原因和文件路径
+
+如果三个位置都找不到模板，停止创建并提示用户重新运行 `project-init`，不生成残缺占位文件。
 
 ### 📊 快速状态 头块（自动维护）
-TODO.md / ISSUES.md / PROGRESS.md 顶部含「📊 快速状态」头块。这些头块由 AI 自动维护，是 LLM 快速判断"要不要读这个文件"的入口。
+已存在的 TODO.md / ISSUES.md / PROGRESS.md 顶部含「📊 快速状态」头块。这些头块由 AI 自动维护，是 LLM 快速判断「要不要读这个文件」的入口。
 
 **读取这些文件时**：
 - 先扫顶部「📊 快速状态」（≤ 10 行）

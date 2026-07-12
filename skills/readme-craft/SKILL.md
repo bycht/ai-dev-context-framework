@@ -1,12 +1,12 @@
 ---
 name: readme-craft
 description: |
-  生成视觉精致、结构清晰、对 LLM 与人类双友好的开源项目 README。遵循 harness-kit README 的设计模板：居中 hero + 徽章行、可选双语 details 折叠、Problem/Solution/Workflow/Principles/Reference 经典结构、Mermaid 流程图统一配色规范、反营销的克制语气、强 LLM 可读性。当用户说"帮我写 README"、"为这个项目生成 README"、"整理 README"、"重写 README"、"把项目介绍写成 README"时触发。
+  生成视觉精致、结构清晰、对 LLM 与人类双友好的开源项目 README。遵循 AI Development Context Framework README 的设计模板：居中 hero、多彩徽章、痛点框、价值主张、章节导航、多语言入口、Mermaid 统一配色、克制语气与强 LLM 可读性。当用户说「帮我写 README」「为这个项目生成 README」「整理 README」「重写 README」「把项目介绍写成 README」时触发。
 ---
 
 # readme-craft — 开源项目 README 设计 Skill
 
-把一个项目的核心信息组织成一份**视觉精致 + 结构清晰 + LLM 友好**的 README，遵循经过验证的章节模板和视觉规范。不是给"任意 README"用的——是为**开源工具/框架/skill/模板类项目**优化的写作 skill。
+把一个项目的核心信息组织成一份**视觉精致 + 结构清晰 + LLM 友好**的 README，遵循经过验证的章节模板和视觉规范，专为**开源工具、框架、Skill 与模板类项目**优化。
 
 ---
 
@@ -23,7 +23,7 @@ description: |
 生成 README 之前，必须收集以下信息（缺失就主动问）：
 
 ### 必填
-1. **项目名 + GitHub 仓库地址**（如 `fluten/harness-kit`，决定徽章链接和 clone 命令）
+1. **项目名 + GitHub 仓库地址**（如 `okht/ai-dev-context-framework`，决定徽章链接和 clone 命令）
 2. **一句话定位**（≤ 20 字，会作为 hero 的 h3 tagline）
 3. **解决的核心问题**（用户痛点，会变成 `## Problem` 章节）
 4. **核心机制 / 解决方案**（项目怎么解决的，会变成 `## Solution`）
@@ -42,7 +42,7 @@ description: |
 
 ## 输出
 
-一个 `README.md` 文件，放在项目根目录。如果用户要双语，则中英两版合并在同一个 README.md 中（默认语言可见，另一种语言用 `<details open>` 折叠）。
+一个放在项目根目录的 `README.md`。多语言项目默认把英文放在根 README，把其他语言放入 `docs/lang/README_XX.md`；仅在用户明确要求单文件双语时使用 `<details open>` 折叠方案。
 
 ---
 
@@ -52,20 +52,19 @@ description: |
 
 | 顺序 | 章节 | 必选 | 何时需要 |
 |---|---|---|---|
-| 1 | 居中 Hero（标题 + 徽章 + 标语 + 简介 + 引言） | ★ | 总是 |
-| 2 | 跨语言跳转链接 | — | 双语项目 |
-| 3 | `## The Problem` / `## 痛点` | ★ | 总是（除非纯工具类） |
-| 4 | `## The Solution` / `## 解决方案` | ★ | 总是 |
-| 5 | `## Workflow` / `## 工作流`（Mermaid 图） | — | 有可视化流程时 |
-| 6 | `## What Gets Generated` / `## Features` | ★ | 总是（标题按项目类型换） |
-| 7 | `## Quick Start` / `## 快速开始` | ★ | 总是 |
-| 8 | `## Key Design Principles` / `## 核心设计原则` | — | 框架/工具类强烈推荐 |
-| 9 | `## Example` / `## 示例` | — | 有真实 example 时 |
-| 10 | `## File Reference` / `## 文件参考` | — | 多文件框架 |
-| 11 | `## Philosophy` / `## 设计哲学` | — | 有强观点的项目 |
-| 12 | `## Contributing` / `## 贡献` | ★ | 总是 |
-| 13 | Footer（作者署名 + 跨语言链接） | ★ | 总是 |
-| 14 | 双语折叠区（另一种语言的完整内容） | — | 双语项目 |
+| 1 | 居中 Hero（标题 + 标语 + 两排徽章） | ★ | 总是 |
+| 2 | 三条痛点 + 价值主张 + 核心流程 | ★ | 总是 |
+| 3 | 章节导航 + 语言导航 | ★ | 总是 |
+| 4 | `## Highlights` / 项目核心章节 | ★ | 总是 |
+| 5 | `## Install` / `## Quick Start` | ★ | 总是 |
+| 6 | `## Usage` + `## Demo` | ★ | 总是 |
+| 7 | `## Workflow`（Mermaid 图） | — | 有可视化流程时 |
+| 8 | `## Features` / `## What Gets Generated` | ★ | 按项目类型选择 |
+| 9 | `## Safety and boundaries` / 限制说明 | — | 涉及文件、隐私、资金或高影响决策时 |
+| 10 | `## Project structure` / `## File Reference` | — | 多文件项目 |
+| 11 | `## Notes` + Contributing 邀请 | ★ | 总是 |
+| 12 | 居中 Footer | ★ | 总是 |
+| 13 | 多语言版本 | — | 多语言项目 |
 
 ---
 
@@ -73,87 +72,89 @@ description: |
 
 ### 1. 居中 Hero 区 ★
 
-**结构**（自上而下，每行用空行隔开以让 markdown 在 `<div>` 里正常渲染）：
+**结构**（自上而下，每行用空行隔开，让 Markdown 在 `<div>` 内正常渲染）：
 
 ````markdown
-<a id="top"></a>
-
 <div align="center">
 
 # {{emoji}} {{Project Name}}
 
-<a href="#chinese-version">🇨🇳 中文文档</a>
+### *{{一句话标语}}*
 
-![Badge1](url) ![Badge2](url) ... [![Author](url)](https://github.com/{{user}})
+[![Badge1](url)](link) [![Badge2](url)](link) [![Stars](url)](link)
 
-### {{一句话标语}}
+[![Capability](url)](link) [![Guardrail](url)](link) [![Platform](url)](link)
 
-{{2-3 句的项目简介，描述项目是什么 + 为谁服务 + 凭什么不一样}}
+<br>
 
-<i>"{{一句精炼的金句，可以是项目核心洞察}}"</i><br>
-<sub>— {{出处或归属}}</sub>
+<table>
+<tr><td align="left">
+
+{{emoji}} &nbsp;{{痛点一}}<br>
+{{emoji}} &nbsp;{{痛点二}}<br>
+{{emoji}} &nbsp;{{痛点三}}
+
+</td></tr>
+</table>
+
+### ✨ {{一句话价值主张}}
+
+**{{输入}} → {{核心机制}} → {{结果}}**
+
+<br>
+
+[✨ Highlights](#-highlights) · [⚡ Install](#-install) · [🚀 Usage](#-usage) · [🎬 Demo](#-demo) · [📂 Structure](#-project-structure) · [📌 Notes](#-notes)
+
+[**English**](README.md) · [**简体中文**](docs/lang/README_ZH.md) · [**Español**](docs/lang/README_ES.md) · [**Deutsch**](docs/lang/README_DE.md) · [**日本語**](docs/lang/README_JA.md) · [**Русский**](docs/lang/README_RU.md) · [**Português**](docs/lang/README_PT.md) · [**한국어**](docs/lang/README_KO.md)
 
 </div>
 ````
 
 **关键规则**：
 - 用 `<div align="center">` 包裹，**不要用 markdown 内置居中**（不存在）
-- 标题前留一个 `<a id="top"></a>` 锚点，方便其他地方跳回
-- 标语用 `### h3`，不要用 `**bold**`——h3 在居中布局里更有 hero 区的视觉重量
-- 引言用 `<i>...</i><br><sub>—...</sub>` **而不是 markdown 的 `>` 块引用**——`>` 在 `<div align="center">` 里不会跟着居中
-- 跨语言链接放在标题正下方，用 `<a>` 而非 `[]()`，因为 `<div>` 内 markdown 解析有时会失效
+- 标语用 `### h3`，保持首屏视觉重量
+- 徽章分两排，每页至少 4 种色相；红色徽章必须对应真实限制或风险
+- 痛点框固定为三条，使用单列表格保持边框和左对齐
+- 章节导航的图标必须与对应标题一致
+- 多语言导航放在 Hero 底部，每页顺序一致并包含当前语言自链
 
-### 2. 跨语言跳转链接
+### 2. 跨语言导航
 
-英文版（默认可见）头部加：
-```html
-<a href="#chinese-version">🇨🇳 中文文档</a>
-```
-中文版（折叠区内）头部加：
-```html
-<a href="#top">🇬🇧 English</a>
-```
-两个锚点：
-- `<a id="top"></a>` 在文件最顶（英文版之上）
-- `<a id="chinese-version"></a>` 在中文版的 `<details>` 之上
+- 默认语言使用根目录 `README.md`
+- 其他语言使用 `docs/lang/README_XX.md`
+- 根 README 指向语言文件时使用 `docs/lang/...`
+- 语言文件指向根目录文件或代码时使用 `../../`
+- 所有页面列出相同语言、相同顺序，并包含当前语言自链
 
-### 3. `## The Problem` / `## 痛点` ★
+### 3. 痛点框 ★
 
-**模式**：用一段 hook + **编号列表** 复现读者经历过的痛感，最后用 **加粗结论句** 点出根因。
+**模式**：在 Hero 内使用三条短句，让读者快速判断项目是否解决自己的问题。
 
 ````markdown
-## The Problem
+<table>
+<tr><td align="left">
 
-You've been here before:
+{{emoji}} &nbsp;{{具体痛点一}}<br>
+{{emoji}} &nbsp;{{具体痛点二}}<br>
+{{emoji}} &nbsp;{{具体痛点三}}
 
-1. {{第一步小痛}}
-2. {{逐步升级}}
-3. {{核心痛点}}
-4. {{延伸代价}}
-5. {{循环往复}}
-
-**The root cause isn't X. It's Y.**
+</td></tr>
+</table>
 ````
 
-不用解释项目本身，**只描述痛**。读者要先认领这个痛，才会想知道解药。
+每条聚焦一个可识别场景，控制在一行内。痛点框之后紧接价值主张和核心流程。
 
-### 4. `## The Solution` / `## 解决方案` ★
+### 4. 价值主张与核心流程 ★
 
-**模式**：一段总览 + 一张结构化表格展示核心机制。
+**模式**：一句价值主张 + 一条粗体流程，让读者在首屏理解输入、机制与结果。
 
 ````markdown
-## The Solution
+### ✨ {{项目如何创造价值}}
 
-{{1-2 句话解释项目本质，用类比让人秒懂}}
-
-**Two skills, one workflow:** ← 或者其他能压成一句话的核心结构
-
-| {{机制} | What it does | When to use |
-|---|---|---|
-| ... | ... | ... |
+**{{输入}} → {{处理}} → {{结果}}**
 ````
 
-表格胜过散文：让读者一眼看到"这个项目由几块组成 + 每块在做什么"。
+详细机制放入后续 Highlights、Features 或 What Gets Generated 章节。
 
 ### 5. `## Workflow` / `## 工作流`（Mermaid 图）
 
@@ -233,18 +234,18 @@ rm -rf /tmp/project
 2. **为什么**：背后的取舍 / 解决了什么问题
 3. **怎么用**：可选的代码示例 / Mermaid 图
 
-参考 harness-kit README 的 5 条原则（LLM-readability / Locked vs Generated / Process vs Decision / Auto-split / Self-maintaining triage headers）作为示范。
+参考 AI Development Context Framework README 的 5 条原则（LLM-readability / Locked vs Generated / Process vs Decision / Auto-split / Self-maintaining triage headers）作为示范。
 
 ### 9. `## Example` / `## 示例`
 
-如果有真实 example 文件，列出来，并**必须加免责说明**（用 `>` 块引用 + ⚠️）：
+如果有真实 example 文件，列出来，并**必须加免责说明**（用 `>` 块引用 + 📌）：
 
 ````markdown
 ## Example: {{Example Name}}
 
 The `examples/` directory contains a complete set of files for **{{name}}** — a {{description}}. See how each template looks when filled with real project data.
 
-> ⚠️ **About this example**
+> 📌 **About this example**
 > - **{{Caveat 1，比如示例的浅度}}**
 > - **{{Caveat 2，比如什么是为了演示强制做的}}**
 > - It's here to show what filled-in templates *look like structurally* — **not what your final output would be**
@@ -254,7 +255,7 @@ The `examples/` directory contains a complete set of files for **{{name}}** — 
 
 ### 10. `## File Reference` / `## 文件参考`
 
-多文件项目（比如 harness-kit 这种生成多个 .md 的框架）必加。每个文件用 `<details>` 折叠：
+多文件项目（比如这种生成多个 `.md` 的上下文框架）必加。每个文件用 `<details>` 折叠：
 
 ````markdown
 <details>
@@ -273,7 +274,7 @@ The `examples/` directory contains a complete set of files for **{{name}}** — 
 ```markdown
 ## Philosophy
 
-Harness Kit is built on three beliefs:
+AI Development Context Framework is built on three beliefs:
 
 1. **{{信念 1}}** {{解释}}
 2. **{{信念 2}}** {{解释}}
@@ -300,9 +301,24 @@ Found a better way? Have a feature you wish existed? PRs welcome.
 
 不要写"Made with ❤️"或"Star this repo if you like it"——克制。
 
-### 14. 双语折叠区
+### 14. 多语言版本
 
-如果项目要双语，把另一种语言的**完整内容**放在文件末尾的 `<details open>` 里：
+多语言项目默认使用独立文件：
+
+```text
+README.md
+docs/lang/README_ZH.md
+docs/lang/README_ES.md
+docs/lang/README_DE.md
+docs/lang/README_JA.md
+docs/lang/README_RU.md
+docs/lang/README_PT.md
+docs/lang/README_KO.md
+```
+
+每个版本都保留完整的 hero、徽章、章节、表格、Mermaid 和语言导航。语言文件位于 `docs/lang/`，其中指向仓库文件的相对链接需要加 `../../`。
+
+用户明确要求单文件双语时，可把另一种语言的**完整内容**放在文件末尾的 `<details open>` 里：
 
 ````markdown
 ---
@@ -319,11 +335,11 @@ Found a better way? Have a feature you wish existed? PRs welcome.
 </details>
 ````
 
-**关键**：
+**单文件方案的关键规则**：
 - 用 `<details open>` 让默认展开（避免读者点开才能看到）
 - 但仍然把英文（默认语言）放在外层——这样英文是第一眼看到的内容
 - 中文版**不重复徽章**（已经在英文头部出现过）
-- 中文版的 Mermaid 图、表格内容**全部都要翻译**（不是只翻译 prose）
+- 中文版需要完整翻译 Mermaid 节点、表格内容与正文
 
 ---
 
@@ -331,19 +347,19 @@ Found a better way? Have a feature you wish existed? PRs welcome.
 
 ### 徽章 (shields.io)
 
-**推荐顺序**（左到右）：
-1. License (`License-MIT-yellow`)
-2. 技术标识 (`Made%20with-Markdown-1f425f` / `Python-3.11-blue` / etc.)
-3. 兼容性 (`Claude%20Code-Compatible-blue`)
-4. 项目类型 (`Claude%20Code-Skill-D97757?logo=anthropic&logoColor=white`)
-5. Author (`Author-{{user}}-181717?logo=github&logoColor=white`，**包成 link** `[![](url)](https://github.com/{{user}})`)
+**推荐分组**：
+1. 第一排：License、版本或语言、技术栈、Stars
+2. 第二排：平台、核心能力、安全承诺或关键限制
+3. 每页至少使用 4 种色相，避免整排徽章颜色接近
+4. 至少保留一枚有真实语义的红色徽章，例如 `Backtest only`、`Conflicts stop` 或 `Output Chinese`
+5. 所有徽章都链接到对应证据、章节或项目页面
 
 **禁止徽章**：
-- ❌ Stars / Forks 计数（虚荣指标，且会因刷新延迟显得过期）
-- ❌ Build status（除非真有 CI）
-- ❌ Coverage（除非真测了）
-- ❌ "Made with ❤️"
-- ❌ "Awesome" badges 互相吹捧
+- ❌ Build status（没有真实 CI 时）
+- ❌ Coverage（没有真实测试覆盖率时）
+- ❌ Release（仓库没有 Release 时）
+- ❌ Production ready、Secure、Private 等缺少证据的承诺
+- ❌ `Made with love`、`Awesome` 等自我评价
 
 **徽章 logo 颜色**：用品牌色，例如：
 - Anthropic / Claude → `D97757`
@@ -396,27 +412,28 @@ Found a better way? Have a feature you wish existed? PRs welcome.
 **作为结构化标记使用**（鼓励）：
 - 📊 快速状态 / 状态总览
 - 🔴🟡🟢✅ 状态色码
-- ⚠️ 警告
+- 📣 更新 / 研究快照
+- 📌 注意事项 / 限制
 - 🤖 给 AI 看的注释
 - 🔒 锁定区
 - 🔓 生成区
 - 💬 待讨论
-- 📄📘📋📂 文件类
+- ✨ 亮点、⚡ 安装、🚀 使用、🎬 演示、🛡 安全、📂 结构
 - 🇨🇳🇬🇧 语言
 
-**作为正文装饰**（**禁止**）：
-- ❌ 🎉 ✨ 🚀 🔥 💯 等"庆祝/增强"emoji
-- ❌ "Built with ❤️"
-- ❌ 标题里随便加 emoji 当 prefix
-- ❌ 一段话里多个无功能 emoji
+**兼容性规则**：
+- 导航图标与对应标题完全一致
+- 更新标题使用 `📣`，注意事项标题使用 `📌`
+- 避免把 `🆕`、`⚠️` 用作标题图标，部分 GitHub 字体环境显示不稳定
+- 一段话内避免堆叠多个无功能 emoji
 
-**hero 区的项目标题**可以加一个图标 emoji（如 `🔧 Harness Kit`），但只能 1 个。
+**hero 区的项目标题**可以加一个图标 emoji（如 `🧰 AI Development Context Framework`），但只能 1 个。
 
 ### 代码块
 
 - **永远带语言提示** `​```bash` `​```python` `​```markdown`
 - **bash 命令前加 `# ` 注释** 解释做什么
-- **多行命令用具体路径**，不要 `{{placeholder}}`（这是 README，不是模板）
+- **多行命令用具体路径**；`{{placeholder}}` 仅用于模板文件
 - **嵌套 markdown** 用 4-backtick 围栏：` ```` ``` ` 内层 ` ``` ` 外层
 
 ### 表格
@@ -428,23 +445,23 @@ Found a better way? Have a feature you wish existed? PRs welcome.
 ### 引用块 `>`
 
 - 用于**警告、提示、免责声明**
-- ⚠️ 开头表示警告，💡 表示提示
-- 不要用 `>` 写大段散文（容易当成 quote 而不是 callout）
+- 📌 开头表示注意事项，💡 表示提示
+- `>` 只承载简短提示、警告和免责声明
 
 ---
 
-## 双语处理
+## 多语言处理
 
 ### 决策点
-1. **要不要双语**：问用户。如果项目预期面向中英双语社区，强烈推荐双语
-2. **默认语言**：通常英文是默认（GitHub 国际可见），中文用 `<details open>` 折叠
-3. **同步性**：每个章节都要两版完整对应，**禁止只翻译标题不翻译正文**
+1. **需要哪些语言**：从用户要求和现有仓库语言确定，避免创建空链接
+2. **默认语言**：通常以英文作为根 README，其他版本放在 `docs/lang/`
+3. **同步性**：所有语言的章节、徽章、表格、代码块和 Mermaid 保持对应，**禁止只翻译标题不翻译正文**
 
 ### 物理结构
-- 同一份 README.md 文件
-- 默认语言（如英文）在外层
-- 另一种语言（如中文）在文件末尾的 `<details open>` 内
-- 顶部双向跳转锚点
+- 根目录保留默认语言 `README.md`
+- 其他版本统一放在 `docs/lang/README_XX.md`
+- 每页列出完整语言导航，并包含当前语言自链
+- 用户明确要求单文件双语时，再使用 `<details open>` 和双向锚点
 
 ### 翻译原则
 - **意译为主**，不要逐字翻译。中文要像中文，不要"翻译腔"
@@ -485,7 +502,7 @@ Found a better way? Have a feature you wish existed? PRs welcome.
 | ASCII 流程图 | 不同字体下错位，且 LLM 解析不可靠。用 Mermaid |
 | 居中对齐用 `<center>` 标签 | HTML5 已废弃，用 `<div align="center">` |
 | 把 License 同时写在徽章和章节里 | 重复。徽章已经表明，删掉章节 |
-| 双语用两个文件 (`README.md` + `README_CN.md`) | 链接管理麻烦、SEO 分散、星标分散。用单文件 + `<details>` |
+| 多语言文件散落仓库根目录 | 目录噪音高、链接难维护。统一放入 `docs/lang/` |
 | 在 commit / PR / README 自夸 | 显得功利。事实陈述足够 |
 | 写"v1.0、v2.0 路线图" | 多数项目永远做不到。删 |
 | 列依赖版本号 | 让 README 频繁过期。让 package.json / requirements.txt 说话 |
@@ -500,17 +517,17 @@ Found a better way? Have a feature you wish existed? PRs welcome.
    - 有无流程决定要不要 Mermaid 工作流图
    - 有无 example 决定要不要 Example 章节
    - 多文件项目决定要不要 File Reference
-   - 是否双语决定要不要复制一份到 `<details open>`
+   - 语言数量决定使用 `docs/lang/` 或用户指定的单文件双语方案
 3. **写英文版（默认语言）**，按"README 标准结构"顺序生成所有适用章节
 4. **生成 Mermaid 图**（如适用），严格按"Mermaid 配色规范"配色
-5. **写中文版**（如双语），完整对应英文每个章节、每张表、每个 mermaid，放进 `<details open>`
+5. **写语言版本**，完整对应英文每个章节、每张表和每个 Mermaid，并验证跨目录相对链接
 6. **应用"写作语气"和"反 pattern"清单**做最后一遍审查
 7. **输出 README.md** 到项目根目录
 8. **告知用户**：建议接下来如何使用——`git add README.md && git commit && git push`，但**不要主动 commit**（除非用户明说）
 
 ---
 
-## 与 harness-kit 内其他 skill 的关系
+## 与 AI Development Context Framework 内其他 skill 的关系
 
 - **spec-gen**：负责生成 SPEC.md（产品需求），与 README 是两件事——SPEC 是给 AI 看的开发上下文，README 是给人/搜索引擎看的项目门面
 - **project-init**：负责生成 CLAUDE.md / TODO.md 等 AI 协作文件，**不生成 README**
