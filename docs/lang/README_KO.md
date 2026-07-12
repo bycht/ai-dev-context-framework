@@ -287,6 +287,11 @@ ai-dev-context-framework/
 │   │   └── templates/*.md.example
 │   └── readme-craft/
 │       ├── SKILL.md
+│       ├── agents/openai.yaml
+│       ├── references/
+│       │   ├── visual-system.md
+│       │   └── verification.md
+│       ├── scripts/validate_readme.py
 │       └── templates/README.md.example
 ├── lite/
 │   ├── README.md
