@@ -4,7 +4,7 @@
 
 ### *コーディングAgentのための仕様、ガードレール、プロジェクトメモリー。*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-プロジェクト構成) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-インストール) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-エディションを選ぶ) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-プロジェクト構成) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-インストール) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-エディションを選ぶ) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Project%20Files-3%20to%209-A855F7)](#-生成されるファイル) [![Guardrails](https://img.shields.io/badge/Guardrails-locked%20zones-EF4444)](#-設計原則) [![Triage](https://img.shields.io/badge/Triage-self--maintaining-0D9488)](#高速トリアージヘッダー) [![Sync](https://img.shields.io/badge/Sync-bash%20script-F97316?logo=gnubash&logoColor=white)](../../scripts/sync-skills.sh)
 
@@ -138,7 +138,7 @@ flowchart LR
 
 Claude Codeに次の一文を渡します。
 
-> ターゲット範囲から管理対象のFull/Lite Skillディレクトリ5つを削除し、`https://github.com/okht/ai-dev-context-framework/tree/main/skills`から3つのFull Skillsをすべてインストールしてください。
+> ターゲット範囲から管理対象のFull/Lite Skillディレクトリ5つを削除し、`https://github.com/bycht/ai-dev-context-framework/tree/main/skills`から3つのFull Skillsをすべてインストールしてください。
 
 <details>
 <summary><b>🛠️ 手動でインストール</b></summary>
@@ -148,7 +148,7 @@ Claude Codeに次の一文を渡します。
 リポジトリをクローンします。
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Claude Codeへグローバルインストールし、管理対象のLite Skillsを削除します。
@@ -336,6 +336,6 @@ IssueとPull Requestを歓迎します。
 
 <br>
 
-**MIT License** © [okht](https://github.com/okht)
+**MIT License** © [bycht](https://github.com/bycht)
 
 </div>

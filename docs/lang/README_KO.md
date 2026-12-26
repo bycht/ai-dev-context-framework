@@ -4,7 +4,7 @@
 
 ### *코딩 Agent를 위한 명세, 가드레일, 프로젝트 메모리.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-프로젝트-구조) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-설치) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-에디션-선택) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-프로젝트-구조) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-설치) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-에디션-선택) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Project%20Files-3%20to%209-A855F7)](#-생성되는-파일) [![Guardrails](https://img.shields.io/badge/Guardrails-locked%20zones-EF4444)](#-설계-원칙) [![Triage](https://img.shields.io/badge/Triage-self--maintaining-0D9488)](#빠른-트리아지-헤더) [![Sync](https://img.shields.io/badge/Sync-bash%20script-F97316?logo=gnubash&logoColor=white)](../../scripts/sync-skills.sh)
 
@@ -138,7 +138,7 @@ flowchart LR
 
 Claude Code에 다음 문장을 전달하세요.
 
-> 대상 범위에서 관리 대상 Full 및 Lite Skill 디렉터리 5개를 제거한 다음 `https://github.com/okht/ai-dev-context-framework/tree/main/skills`에서 세 가지 Full Skills를 모두 설치하세요.
+> 대상 범위에서 관리 대상 Full 및 Lite Skill 디렉터리 5개를 제거한 다음 `https://github.com/bycht/ai-dev-context-framework/tree/main/skills`에서 세 가지 Full Skills를 모두 설치하세요.
 
 <details>
 <summary><b>🛠️ 직접 설치</b></summary>
@@ -148,7 +148,7 @@ Claude Code에 다음 문장을 전달하세요.
 저장소를 복제합니다.
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Claude Code에 전역으로 설치하고 관리 대상 Lite Skills를 정리합니다.
@@ -336,6 +336,6 @@ Issue와 Pull Request를 환영합니다.
 
 <br>
 
-**MIT License** © [okht](https://github.com/okht)
+**MIT License** © [bycht](https://github.com/bycht)
 
 </div>

@@ -4,7 +4,7 @@
 
 ### *Три основных файла для сфокусированной разработки с ИИ.*
 
-[![Лицензия: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-структура-проекта) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-установка) [![Редакция](https://img.shields.io/badge/Edition-Lite-2563EB)](#-выберите-lite) [![Звёзды](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![Лицензия: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-структура-проекта) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-установка) [![Редакция](https://img.shields.io/badge/Edition-Lite-2563EB)](#-выберите-lite) [![Звёзды](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Основные файлы](https://img.shields.io/badge/Core%20Files-3-A855F7)](#-три-основных-файла-проекта) [![Skills](https://img.shields.io/badge/Skills-2-0D9488)](#-два-skill-модуля) [![Защитные правила](https://img.shields.io/badge/Guardrails-7-EF4444)](#-принципы-проектирования) [![Размер задач](https://img.shields.io/badge/Task%20sizing-S%20to%20XL-F97316)](#размер-задач)
 
@@ -112,7 +112,7 @@ Lite всегда создаёт одни и те же три основных �
 
 Передайте Claude Code эту строку:
 
-> Удали пять управляемых каталогов Skills редакций Full и Lite из целевой области, затем установи оба Skills редакции Lite из `https://github.com/okht/ai-dev-context-framework/tree/main/lite/skills`.
+> Удали пять управляемых каталогов Skills редакций Full и Lite из целевой области, затем установи оба Skills редакции Lite из `https://github.com/bycht/ai-dev-context-framework/tree/main/lite/skills`.
 
 <details>
 <summary><b>🛠️ Ручная установка</b></summary>
@@ -122,7 +122,7 @@ Lite всегда создаёт одни и те же три основных �
 Клонируйте репозиторий:
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Установите Lite глобально для Claude Code и удалите все управляемые Skills редакции Full:
@@ -260,7 +260,7 @@ lite/
 - Репозиторий распространяет исходные папки Skills и не публикует упакованные релизы `.skill`.
 - Проверяйте созданные требования, ограничения и задачи перед использованием в реальном проекте.
 
-Сообщения о проблемах и pull requests размещайте в [основном репозитории](https://github.com/okht/ai-dev-context-framework).
+Сообщения о проблемах и pull requests размещайте в [основном репозитории](https://github.com/bycht/ai-dev-context-framework).
 
 ---
 
@@ -270,6 +270,6 @@ lite/
 
 <br>
 
-**Лицензия MIT** © [okht](https://github.com/okht)
+**Лицензия MIT** © [bycht](https://github.com/bycht)
 
 </div>

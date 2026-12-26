@@ -4,7 +4,7 @@
 
 ### *为编程 Agent 准备规格、护栏与跨会话项目记忆。*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-项目结构) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-安装) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-选择版本) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-项目结构) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-安装) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-选择版本) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Project%20Files-3%20to%209-A855F7)](#-会生成哪些文件) [![Guardrails](https://img.shields.io/badge/Guardrails-locked%20zones-EF4444)](#-设计原则) [![Triage](https://img.shields.io/badge/Triage-self--maintaining-0D9488)](#-快速分诊头) [![Sync](https://img.shields.io/badge/Sync-bash%20script-F97316?logo=gnubash&logoColor=white)](../../scripts/sync-skills.sh)
 
@@ -138,7 +138,7 @@ flowchart LR
 
 把下面这句话交给 Claude Code：
 
-> 先从目标范围删除框架管理的五个 Full／Lite 技能目录，再安装这个仓库中的三个 Full 技能：`https://github.com/okht/ai-dev-context-framework/tree/main/skills`。
+> 先从目标范围删除框架管理的五个 Full／Lite 技能目录，再安装这个仓库中的三个 Full 技能：`https://github.com/bycht/ai-dev-context-framework/tree/main/skills`。
 
 <details>
 <summary><b>🛠️ 手动安装</b></summary>
@@ -148,7 +148,7 @@ flowchart LR
 克隆仓库：
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 全局安装到 Claude Code，并清理框架管理的 Lite 技能：
@@ -336,6 +336,6 @@ ai-dev-context-framework/
 
 <br>
 
-**MIT License** © [okht](https://github.com/okht)
+**MIT License** © [bycht](https://github.com/bycht)
 
 </div>

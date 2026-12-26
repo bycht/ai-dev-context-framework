@@ -4,7 +4,7 @@
 
 ### *用三个核心文件支撑聚焦的 AI 辅助开发。*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-项目结构) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-安装) [![Edition](https://img.shields.io/badge/Edition-Lite-2563EB)](#-选择-lite) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-项目结构) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-安装) [![Edition](https://img.shields.io/badge/Edition-Lite-2563EB)](#-选择-lite) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Core%20Files-3-A855F7)](#-三个核心项目文件) [![Skills](https://img.shields.io/badge/Skills-2-0D9488)](#-两个技能) [![Guardrails](https://img.shields.io/badge/Guardrails-7-EF4444)](#-设计原则) [![Task sizing](https://img.shields.io/badge/Task%20sizing-S%20to%20XL-F97316)](#任务工作量)
 
@@ -112,7 +112,7 @@ Lite 始终生成相同的三个核心文件。SPEC 超过 300 行时会提示�
 
 把下面这句话交给 Claude Code：
 
-> 先从目标范围删除框架管理的五个 Full／Lite 技能目录，再安装这个目录中的两个 Lite 技能：`https://github.com/okht/ai-dev-context-framework/tree/main/lite/skills`。
+> 先从目标范围删除框架管理的五个 Full／Lite 技能目录，再安装这个目录中的两个 Lite 技能：`https://github.com/bycht/ai-dev-context-framework/tree/main/lite/skills`。
 
 <details>
 <summary><b>🛠️ 手动安装</b></summary>
@@ -122,7 +122,7 @@ Lite 始终生成相同的三个核心文件。SPEC 超过 300 行时会提示�
 克隆仓库：
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 全局安装 Lite 版，并清理框架管理的 Full 技能：
@@ -260,7 +260,7 @@ Lite 与主仓库共用根目录的 [`LICENSE`](../../../LICENSE)，内容仅包
 - 仓库提供源技能目录，没有发布打包后的 `.skill` Release。
 - 在真实项目中使用前，请检查生成的需求、约束和任务。
 
-Issue 和 Pull Request 统一提交到[主仓库](https://github.com/okht/ai-dev-context-framework)。
+Issue 和 Pull Request 统一提交到[主仓库](https://github.com/bycht/ai-dev-context-framework)。
 
 ---
 
@@ -270,6 +270,6 @@ Issue 和 Pull Request 统一提交到[主仓库](https://github.com/okht/ai-dev
 
 <br>
 
-**MIT License** © [okht](https://github.com/okht)
+**MIT License** © [bycht](https://github.com/bycht)
 
 </div>

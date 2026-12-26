@@ -4,7 +4,7 @@
 
 ### *Tres archivos principales para un desarrollo asistido por IA con foco.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-estructura-del-proyecto) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-instalación) [![Edition](https://img.shields.io/badge/Edition-Lite-2563EB)](#-elige-lite) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-estructura-del-proyecto) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-instalación) [![Edition](https://img.shields.io/badge/Edition-Lite-2563EB)](#-elige-lite) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Core%20Files-3-A855F7)](#-tres-archivos-principales-del-proyecto) [![Skills](https://img.shields.io/badge/Skills-2-0D9488)](#-dos-skills) [![Guardrails](https://img.shields.io/badge/Guardrails-7-EF4444)](#-principios-de-diseño) [![Task sizing](https://img.shields.io/badge/Task%20sizing-S%20to%20XL-F97316)](#dimensionamiento-de-tareas)
 
@@ -112,7 +112,7 @@ Lite genera siempre los mismos tres archivos principales. Un SPEC de más de 300
 
 Da a Claude Code esta instrucción:
 
-> Elimina los cinco directorios de Skills Full y Lite gestionados del ámbito de destino y después instala ambos Skills Lite desde `https://github.com/okht/ai-dev-context-framework/tree/main/lite/skills`.
+> Elimina los cinco directorios de Skills Full y Lite gestionados del ámbito de destino y después instala ambos Skills Lite desde `https://github.com/bycht/ai-dev-context-framework/tree/main/lite/skills`.
 
 <details>
 <summary><b>🛠️ Instalación manual</b></summary>
@@ -122,7 +122,7 @@ Da a Claude Code esta instrucción:
 Clona el repositorio:
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Instala Lite globalmente para Claude Code y limpia los Skills Full gestionados:
@@ -260,7 +260,7 @@ La edición Lite comparte el archivo [`LICENSE`](../../../LICENSE) de la raíz d
 - El repositorio distribuye carpetas fuente de Skills y no publica versiones `.skill` empaquetadas.
 - Revisa los requisitos, las restricciones y las tareas generadas antes de utilizarlos en un proyecto real.
 
-Las incidencias y pull requests se gestionan en el [repositorio principal](https://github.com/okht/ai-dev-context-framework).
+Las incidencias y pull requests se gestionan en el [repositorio principal](https://github.com/bycht/ai-dev-context-framework).
 
 ---
 
@@ -270,6 +270,6 @@ Las incidencias y pull requests se gestionan en el [repositorio principal](https
 
 <br>
 
-**Licencia MIT** © [okht](https://github.com/okht)
+**Licencia MIT** © [bycht](https://github.com/bycht)
 
 </div>

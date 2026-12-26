@@ -4,7 +4,7 @@
 
 ### *Three core files for focused AI-assisted development.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-project-structure) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-install) [![Edition](https://img.shields.io/badge/Edition-Lite-2563EB)](#-choose-lite) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-project-structure) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-install) [![Edition](https://img.shields.io/badge/Edition-Lite-2563EB)](#-choose-lite) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Core%20Files-3-A855F7)](#-three-core-project-files) [![Skills](https://img.shields.io/badge/Skills-2-0D9488)](#-two-skills) [![Guardrails](https://img.shields.io/badge/Guardrails-7-EF4444)](#-design-principles) [![Task sizing](https://img.shields.io/badge/Task%20sizing-S%20to%20XL-F97316)](#task-sizing)
 
@@ -112,7 +112,7 @@ Lite always generates the same three core files. A SPEC above 300 lines prompts 
 
 Give Claude Code this line:
 
-> Remove the five managed Full and Lite Skill directories from the target scope, then install both Lite Skills from `https://github.com/okht/ai-dev-context-framework/tree/main/lite/skills`.
+> Remove the five managed Full and Lite Skill directories from the target scope, then install both Lite Skills from `https://github.com/bycht/ai-dev-context-framework/tree/main/lite/skills`.
 
 <details>
 <summary><b>🛠️ Install manually</b></summary>
@@ -122,7 +122,7 @@ Give Claude Code this line:
 Clone the repository:
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Install Lite globally for Claude Code and clean any managed Full Skills:
@@ -260,7 +260,7 @@ The Lite edition shares the repository's root [`LICENSE`](../LICENSE). It contai
 - The repository distributes source Skill folders and does not publish packaged `.skill` releases.
 - Review generated requirements, constraints, and tasks before using them in a real project.
 
-Issues and pull requests belong in the [main repository](https://github.com/okht/ai-dev-context-framework).
+Issues and pull requests belong in the [main repository](https://github.com/bycht/ai-dev-context-framework).
 
 ---
 
@@ -270,6 +270,6 @@ Issues and pull requests belong in the [main repository](https://github.com/okht
 
 <br>
 
-**MIT License** © [okht](https://github.com/okht)
+**MIT License** © [bycht](https://github.com/bycht)
 
 </div>

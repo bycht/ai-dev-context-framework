@@ -4,7 +4,7 @@
 
 ### *Especificaciones, guardrails y memoria de proyecto para Agents de programación.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-estructura-del-proyecto) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-instalación) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-elige-una-edición) [![Stars](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-estructura-del-proyecto) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-instalación) [![Edition](https://img.shields.io/badge/Edition-Full-2563EB)](#-elige-una-edición) [![Stars](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Files](https://img.shields.io/badge/Project%20Files-3%20to%209-A855F7)](#-qué-se-genera) [![Guardrails](https://img.shields.io/badge/Guardrails-locked%20zones-EF4444)](#-principios-de-diseño) [![Triage](https://img.shields.io/badge/Triage-self--maintaining-0D9488)](#cabeceras-de-triaje-rápido) [![Sync](https://img.shields.io/badge/Sync-bash%20script-F97316?logo=gnubash&logoColor=white)](../../scripts/sync-skills.sh)
 
@@ -138,7 +138,7 @@ Estas instrucciones instalan la edición Full. Para la configuración de tres ar
 
 Da a Claude Code esta instrucción:
 
-> Elimina los cinco directorios de Skills Full y Lite gestionados del ámbito de destino y después instala los tres Skills Full desde `https://github.com/okht/ai-dev-context-framework/tree/main/skills`.
+> Elimina los cinco directorios de Skills Full y Lite gestionados del ámbito de destino y después instala los tres Skills Full desde `https://github.com/bycht/ai-dev-context-framework/tree/main/skills`.
 
 <details>
 <summary><b>🛠️ Instalación manual</b></summary>
@@ -148,7 +148,7 @@ Da a Claude Code esta instrucción:
 Clona el repositorio:
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Instala globalmente para Claude Code y limpia los Skills Lite gestionados:
@@ -336,6 +336,6 @@ Se aceptan incidencias y pull requests.
 
 <br>
 
-**Licencia MIT** © [okht](https://github.com/okht)
+**Licencia MIT** © [bycht](https://github.com/bycht)
 
 </div>

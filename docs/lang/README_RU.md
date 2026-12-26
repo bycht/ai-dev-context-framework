@@ -4,7 +4,7 @@
 
 ### *Спецификации, защитные правила и память проекта для агентов разработки.*
 
-[![Лицензия: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-структура-проекта) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-установка) [![Редакция](https://img.shields.io/badge/Edition-Full-2563EB)](#-выберите-редакцию) [![Звёзды](https://img.shields.io/github/stars/okht/ai-dev-context-framework?style=social)](https://github.com/okht/ai-dev-context-framework)
+[![Лицензия: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg)](../../LICENSE) [![Markdown](https://img.shields.io/badge/Made%20with-Markdown-0EA5E9?logo=markdown&logoColor=white)](#-структура-проекта) [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skills-7C3AED?logo=anthropic&logoColor=white)](#-установка) [![Редакция](https://img.shields.io/badge/Edition-Full-2563EB)](#-выберите-редакцию) [![Звёзды](https://img.shields.io/github/stars/bycht/ai-dev-context-framework?style=social)](https://github.com/bycht/ai-dev-context-framework)
 
 [![Файлы](https://img.shields.io/badge/Project%20Files-3%20to%209-A855F7)](#-что-создаётся) [![Защитные правила](https://img.shields.io/badge/Guardrails-locked%20zones-EF4444)](#-принципы-проектирования) [![Триаж](https://img.shields.io/badge/Triage-self--maintaining-0D9488)](#быстрые-заголовки-для-триажа) [![Синхронизация](https://img.shields.io/badge/Sync-bash%20script-F97316?logo=gnubash&logoColor=white)](../../scripts/sync-skills.sh)
 
@@ -138,7 +138,7 @@ flowchart LR
 
 Передайте Claude Code эту строку:
 
-> Удали пять управляемых каталогов Skills редакций Full и Lite из целевой области, затем установи все три Skills редакции Full из `https://github.com/okht/ai-dev-context-framework/tree/main/skills`.
+> Удали пять управляемых каталогов Skills редакций Full и Lite из целевой области, затем установи все три Skills редакции Full из `https://github.com/bycht/ai-dev-context-framework/tree/main/skills`.
 
 <details>
 <summary><b>🛠️ Ручная установка</b></summary>
@@ -148,7 +148,7 @@ flowchart LR
 Клонируйте репозиторий:
 
 ```bash
-git clone --depth=1 https://github.com/okht/ai-dev-context-framework.git
+git clone --depth=1 https://github.com/bycht/ai-dev-context-framework.git
 ```
 
 Установите Skills глобально для Claude Code и удалите все управляемые Skills редакции Lite:
@@ -336,6 +336,6 @@ Issues и pull requests приветствуются.
 
 <br>
 
-**Лицензия MIT** © [okht](https://github.com/okht)
+**Лицензия MIT** © [bycht](https://github.com/bycht)
 
 </div>
